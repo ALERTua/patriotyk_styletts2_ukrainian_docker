@@ -3,6 +3,9 @@
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
 [![Russian Warship Go Fuck Yourself](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/RussianWarship.svg)](https://stand-with-ukraine.pp.ua)
 
+> [!WARNING]
+> This project is archived and gets no more updates. Use [ha-holos-tts](https://github.com/ALERTua/ha-holos-tts) instead. It runs the newer HolosTTS model of the same author, and it replaces this container and the API container with one container. It has its own web page (`WEB_UI=1`). Read the [migration guide](https://github.com/ALERTua/ha-holos-tts/blob/main/docs/migrating-from-styletts2.md).
+
 
 ## Docker container for patriotyk/styletts2_ukrainian Gradio app
 
