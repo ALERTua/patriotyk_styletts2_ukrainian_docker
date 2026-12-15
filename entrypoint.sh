@@ -22,4 +22,8 @@ if [[ -n "${EXTRA_PACKAGES}" ]]; then
   uv pip install ${EXTRA_PACKAGES}
 fi
 
+echo "WARNING: This project is archived and gets no more updates."
+echo "WARNING: Move to ha-holos-tts, which replaces this container and the API container with one container:"
+echo "WARNING: https://github.com/ALERTua/ha-holos-tts/blob/main/docs/migrating-from-styletts2.md"
+
 exec uv run --no-config entrypoint.py
